@@ -1,0 +1,22 @@
+# Logs
+*.log
+public/mail_debug.log
+
+# Temporary/Scratch Files
+scratch/
+scratch_*.php
+migrate_slugs.php
+
+# Environment/Database (Protect sensitive info)
+config/database.php.local
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+.gemini/
+.gemini-agent-data/
